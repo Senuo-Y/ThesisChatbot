@@ -1,0 +1,7 @@
+python-dotenv
+pymupdf4llm
+langchain_text_splitters
+sentence_transformers
+chromadb
+google-genai
+streamlit
